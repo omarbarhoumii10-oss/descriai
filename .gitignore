@@ -1,0 +1,14 @@
+# dépendances
+/node_modules
+
+# Next.js
+/.next
+/out
+
+# secrets — NE JAMAIS committer
+.env.local
+.env*.local
+
+# divers
+.DS_Store
+*.log
